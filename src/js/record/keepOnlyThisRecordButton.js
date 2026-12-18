@@ -16,7 +16,12 @@ function keepOnlyThisRecordButton(i)
     }
 
     console.log("Keeping Only Record " + i);
-    records = records.splice(i, 1);
+    
+    //records = records.splice(i, 1);
+    if (i >= 0 && i < records.length)
+    {
+        records = [records[i]];
+    }
 
     printRecords();
     console.log("records = " + JSON.stringify(records) + ";");

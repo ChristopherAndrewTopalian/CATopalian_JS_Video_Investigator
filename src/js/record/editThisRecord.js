@@ -18,6 +18,8 @@ function editThisRecord(i)
 
     let existingId = records[i].recordId;
 
+    let existingTitle = records[i].title || theTitle;
+
     recordEntry =
     {
         recordId: existingId,
@@ -27,7 +29,8 @@ function editThisRecord(i)
         endMins: theTotalEndMinutes,
         note: NotesEntered,
         words: WordsEntered,
-        conclusion: ConclusionEntered
+        conclusion: ConclusionEntered,
+        title: existingTitle
     };
 
     records.splice(i, 1, recordEntry);

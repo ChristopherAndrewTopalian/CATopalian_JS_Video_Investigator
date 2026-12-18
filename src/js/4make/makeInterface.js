@@ -60,7 +60,7 @@ function makeInterface()
     scrubberContainer.style.width = '100%';
     scrubberContainer.style.padding = '10px 20px';
     scrubberContainer.style.boxSizing = 'border-box';
-    scrubberContainer.style.backgroundColor = 'rgb(40, 40, 40);'; 
+    scrubberContainer.style.backgroundColor = 'rgb(40, 40, 40)'; 
 
     // Create the Range Slider
     let customScrubber = ce('input');
@@ -733,7 +733,7 @@ function makeInterface()
 
     let endContainer = ce('div');
     endContainer.style.display = 'flex';
-    endContainer.flexDirection = 'row';
+    endContainer.style.flexDirection = 'row';
     rightContainer.append(endContainer);
 
     //-//

@@ -13,12 +13,13 @@ function whenLoaded()
 
     // when playing, show the current time of video
     // when playing, show the current time of video
-    ge("video1").addEventListener("timeupdate", function()
+
+    // single timeupdate listener:
+    if (activeEndTime !== null && this.currentTime >= activeEndTime)
     {
-        // 'this' automatically refers to ge("video1") inside this event
-        ge("currentTimeTopLeft").textContent = formatTimecode(this.currentTime);
-        
-    }, false);
+        this.pause();
+        activeEndTime = null;
+    }
 
     //-//
 
