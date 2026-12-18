@@ -4,6 +4,7 @@ let records = [];
 
 let StartTimeEntered;
 let EndTimeEntered;
+let activeEndTime = null;
 
 let NotesEntered;
 let WordsEntered;
